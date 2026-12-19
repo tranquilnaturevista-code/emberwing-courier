@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwing Courier — Sunset Archipelago Flight</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky-canvas" width="1280" height="720"></canvas>
+  <div id="title-card">
+    <h1>EMBERWING COURIER</h1>
+    <p class="tagline">Thread five golden rings over the sunset archipelago,<br>then bring the mail plane home to Runway 09.</p>
+    <p class="keys">Arrows / WASD pitch &amp; bank &nbsp;·&nbsp; Shift / Ctrl throttle &nbsp;·&nbsp; Space boost<br>
+    Mouse steers &nbsp;·&nbsp; Wheel throttle &nbsp;·&nbsp; C cockpit &nbsp;·&nbsp; P pause &nbsp;·&nbsp; R restart</p>
+    <button id="start-button" type="button">TAKE OFF</button>
+  </div>
+  <div id="end-card" hidden>
+    <h1 id="end-title">DELIVERY COMPLETE</h1>
+    <p id="end-detail"></p>
+    <button id="again-button" type="button">FLY AGAIN (R)</button>
+  </div>
+</main>
+<script src="js/world.js"></script>
+<script src="js/input.js"></script>
+<script src="js/physics.js"></script>
+<script src="js/terrain.js"></script>
+<script src="js/aircraft.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
